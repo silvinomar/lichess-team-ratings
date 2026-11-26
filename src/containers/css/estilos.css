@@ -262,15 +262,6 @@ input {
     --mode-accent: var(--glaze-slate);
 }
 
-.mode-swatch {
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    flex: 0 0 10px;
-    border: 1px solid rgba(32, 43, 39, 0.22);
-    border-radius: 50%;
-    background: var(--mode-accent);
-}
 
 .team-facts {
     display: grid;
@@ -820,4 +811,98 @@ input {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
     }
+}
+
+
+
+/* LICHESS FONT ICONS */
+
+@font-face {
+    font-family: "lichess";
+    src: url("../fonts/lichess.woff2") format("woff2"), url("../fonts/lichess.woff") format("woff")
+}
+
+.li-icon {
+    font-family: 'lichess';
+    font-style: normal;
+    font-weight: 400;
+}
+
+.i-chess960::after {
+    content: '\E01B'
+}
+
+.i-atomic::after {
+    content: '\E031'
+}
+
+.i-blitz::after {
+    content: '\E01D'
+}
+
+.i-crazyhouse::after {
+    content: '\E00B'
+}
+
+.i-bullet::after {
+    content: '\E047'
+}
+
+.i-correspondence::after {
+    content: '\E02E'
+}
+
+.i-horde::after {
+    content: '\E052'
+}
+
+.i-puzzle::after {
+    content: '\E021'
+}
+
+.i-classical::after {
+    content: '\E01F'
+}
+
+.i-rapid::after {
+    content: '\E017'
+}
+
+.i-ultraBullet::after {
+    content: '\E06E'
+}
+
+.i-antichess::after {
+    content: '\E033'
+}
+
+.i-kingOfTheHill::after {
+    content: '\E01C'
+}
+
+.i-racingKings::after {
+    content: '\E00A'
+}
+
+.i-threeCheck::after {
+    content: '\E022'
+}
+
+.i-info::after {
+    content: '\E005'
+}
+
+.i-champion::after,
+.i-Super::after,
+.i-Standards::after,
+.i-Variants::after {
+    content: '\E05A'
+}
+
+.i-team::after {
+    content: '\E059'
+}
+
+.i-crown::after {
+    content: '\E036'
 }

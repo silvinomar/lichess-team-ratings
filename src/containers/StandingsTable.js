@@ -1,6 +1,8 @@
 import React from 'react';
 import PlayerName from './PlayerName.js';
 import { perfLabel } from '../utils/stats.js';
+import { perfKey } from '../utils/stats.js';
+
 
 // Número de jogadores mostrados por omissão em cada tabela
 export const TOP_N = 5;
@@ -37,7 +39,7 @@ class StandingsTable extends React.Component {
                 <article className="standings-card">
                     <header className="standings-card-header">
                         <h3>
-                            <span className="mode-swatch" aria-hidden="true" />
+                            <span className={`li-icon i-${name}`} aria-hidden="true" />
                             {perfLabel(name)}
                         </h3>
                         <p className="standings-card-meta">
